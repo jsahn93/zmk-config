@@ -7,10 +7,15 @@ manifest:
   projects:
     - name: zmk
       remote: cormoran
-      revision: v0.3+custom-studio-protocol
-      import: app/west.yml
+      revision: main+custom-studio-protocol
+      import:
+        file: app/west.yml
     - name: zmk-behavior-runtime-sensor-rotate
       remote: cormoran
       revision: main
+    - name: zmk-feature-runtime-macro
+      remote: cormoran
+      revision: main
+      import: true
   self:
     path: config
