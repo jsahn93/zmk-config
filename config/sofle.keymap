@@ -23,6 +23,16 @@
             tapping-term-ms = <150>;
             flavor = "tap-preferred";
         };
+
+        mod_mkp: mod_mkp {
+            compatible = "zmk,behavior-hold-tap";
+            label = "MOD_MKP";
+            bindings = <&kp>, <&mkp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <150>;
+            flavor = "tap-preferred";
+        };
     };
 
     macros {
@@ -84,11 +94,11 @@
         adjust_layer {
             display-name = "adjust";
             bindings = <
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                   &none     &none  &none  &none  &none  &none
-&trans      &kp HOME      &kp BSPC      &kp UP        &kp DEL       &kp PG_UP                      &mkp MB4  &none  &none  &none  &none  &none
-&none       &kp END       &kp LEFT      &kp DOWN      &kp RIGHT     &kp PG_DN                      &mkp MB5  &none  &none  &none  &none  &none
-&none       &kp RET       &kp TAB       &mkp LCLK     &mkp RCLK     &mkp MCLK     &trans    &none  &trans    &none  &none  &none  &none  &none
-                          &none         &none         &none         &none         &none     &none  &none     &none  &none  &none
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1         &bt BT_SEL 2               &bt BT_SEL 3             &bt BT_SEL 4                   &none     &none           &none           &none            &none           &none
+&trans      &kp HOME      &kp BSPC             &kp UP                     &kp DEL                  &kp PG_UP                      &mkp MB4  &msc SCRL_LEFT  &mmv MOVE_UP    &msc SCRL_RIGHT  &msc SCRL_UP    &none
+&none       &kp END       &kp LEFT             &kp DOWN                   &kp RIGHT                &kp PG_DN                      &mkp MB5  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &none
+&none       &kp RET       &ht_kp LEFT_ALT TAB  &mod_mkp LEFT_CONTROL MB1  &mod_mkp LEFT_SHIFT MB2  &mkp MCLK     &trans    &none  &trans    &none           &none           &none            &none           &none
+                          &none                &none                      &none                    &none         &none     &none  &none     &none           &none           &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
