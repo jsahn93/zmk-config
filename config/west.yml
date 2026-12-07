@@ -12,6 +12,9 @@ manifest:
     - name: zmk-behavior-runtime-sensor-rotate
       remote: cormoran
       revision: main
+    - name: zmk-feature-custom-settings
+      remote: cormoran
+      revision: main
     - name: zmk-feature-os-detection
       remote: cormoran
       revision: main
