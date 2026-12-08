@@ -76,7 +76,7 @@
         };
 
         Numpad {
-            display-name = "lower";
+            display-name = "numpad";
             bindings = <
 &trans     &trans    &trans     &trans     &trans     &trans                                   &kp F6     &kp F7        &kp F8        &kp F9        &kp F10       &kp F11
 &kp GRAVE  &kp RALT  &trans     &trans     &trans     &trans                                   &emdash    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F12
@@ -89,7 +89,7 @@
         };
 
         Function {
-            display-name = "raise";
+            display-name = "function";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans     &trans     &trans    &trans    &trans
 &trans      &kp GRAVE     &kp F7        &kp F8        &kp F9        &kp F10                         &trans  &trans     &kp UP     &trans    &kp RALT  &trans
@@ -102,26 +102,40 @@
         };
 
         Navigation {
-            display-name = "adjust";
+            display-name = "navi";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1         &bt BT_SEL 2               &bt BT_SEL 3             &bt BT_SEL 4                   &none     &none           &none           &none            &none           &none
 &trans      &kp HOME      &kp BSPC             &kp UP                     &kp DEL                  &kp PG_UP                      &mkp MB4  &msc SCRL_LEFT  &mmv MOVE_UP    &msc SCRL_RIGHT  &msc SCRL_UP    &none
 &none       &kp END       &kp LEFT             &kp DOWN                   &kp RIGHT                &kp PG_DN                      &mkp MB5  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &none
 &none       &kp RET       &ht_kp LEFT_ALT TAB  &mod_mkp LEFT_CONTROL MB1  &mod_mkp LEFT_SHIFT MB2  &mkp MCLK     &trans    &none  &trans    &none           &none           &none            &none           &none
-                          &none                &none                      &none                    &mo 1         &none     &none  &none     &none           &none           &none
+                          &none                &none                      &none                    &trans        &none     &none  &none     &none           &none           &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
 
-        layer_4 {
+        Tmp {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans  &mo 1   &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
             >;
+        };
+    };
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        ReverseL {
+            if-layers = <4 2>;
+            then-layer = <1>;
+        };
+
+        ReverseR {
+            if-layers = <5 3>;
+            then-layer = <1>;
         };
     };
 };
