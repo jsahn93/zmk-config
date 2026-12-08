@@ -52,25 +52,35 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        Default {
             display-name = "default";
             bindings = <
 &kp GRAVE  &kp KP_NUMBER_1  &kp KP_N2  &kp KP_N3  &kp KP_N4  &kp KP_N5                         &kp KP_N6  &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp KP_N0  &none
 &kp ESC    &kp Q            &kp W      &kp F      &kp P      &kp B                             &kp J      &kp L      &kp U      &kp Y      &kp SEMI   &kp BSPC
 &kp TAB    &kp A            &kp R      &kp S      &kp T      &kp G                             &kp M      &kp N      &kp E      &kp I      &kp O      &kp SQT
 &kp LSHFT  &kp Z            &kp X      &kp C      &kp D      &kp V      &kp C_MUTE    &none    &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH   &kp RSHFT
-                            &kp LGUI   &mo 2      &mo 3      &mo 1      &kp SPACE     &kp RET  &mo 2      &mo 1      &kp RALT   &kp RGUI
+                            &mo 3      &mo 4      &mo 1      &mo 2      &kp SPACE     &kp RET  &mo 3      &mo 1      &mo 2      &kp RGUI
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
 
-        lower_layer {
+        Reverse {
+            bindings = <
+&trans  &trans     &trans      &trans     &trans         &trans                          &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp SEMI   &kp Y       &kp U      &kp L          &kp J                           &kp B   &kp P   &kp F   &kp W   &kp Q   &trans
+&trans  &kp O      &kp I       &kp E      &kp N          &kp M                           &kp G   &kp T   &kp S   &kp R   &kp A   &trans
+&trans  &kp SLASH  &kp PERIOD  &kp COMMA  &kp H          &kp K      &trans       &trans  &kp V   &kp D   &kp C   &kp X   &kp Z   &trans
+                   &trans      &trans     &kp BACKSPACE  &kp ENTER  &kp SPACE    &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        Numpad {
             display-name = "lower";
             bindings = <
 &trans     &trans    &trans     &trans     &trans     &trans                                   &kp F6     &kp F7        &kp F8        &kp F9        &kp F10       &kp F11
 &kp GRAVE  &kp RALT  &trans     &trans     &trans     &trans                                   &emdash    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F12
-&trans     &sk LGUI  &sk LALT   &sk LCTRL  &sk LSHFT  &kp LC(T)                                &kp MINUS  &kp NUMBER_4  &kp N5        &kp KP_N6     &kp SQT       &kp BSLH
+&trans     &sk LGUI  &sk LALT   &sk LCTRL  &sk LSHFT  &kp LC(T)                                &kp MINUS  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SQT       &kp BSLH
 &trans     &kp ESC   &kp LC(X)  &kp LC(C)  &kp LC(D)  &kp LC(A)  &trans                &trans  &kp EQUAL  &kp NUMBER_1  &kp NUMBER_2  &kp N3        &kp FSLH      &trans
                      &trans     &trans     &trans     &trans     &kp LC(LEFT_SHIFT)    &trans  &trans     &trans        &trans        &trans
             >;
@@ -78,7 +88,7 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
 
-        raise_layer {
+        Function {
             display-name = "raise";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans     &trans     &trans    &trans    &trans
@@ -91,7 +101,7 @@
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
 
-        adjust_layer {
+        Navigation {
             display-name = "adjust";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1         &bt BT_SEL 2               &bt BT_SEL 3             &bt BT_SEL 4                   &none     &none           &none           &none            &none           &none
