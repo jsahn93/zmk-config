@@ -59,7 +59,7 @@
 &kp ESC    &kp Q            &kp W      &kp F      &kp P      &kp B                             &kp J      &kp L      &kp U      &kp Y      &kp SEMI   &kp BSPC
 &kp TAB    &kp A            &kp R      &kp S      &kp T      &kp G                             &kp M      &kp N      &kp E      &kp I      &kp O      &kp SQT
 &kp LSHFT  &kp Z            &kp X      &kp C      &kp D      &kp V      &kp C_MUTE    &none    &kp K      &kp H      &kp COMMA  &kp DOT    &kp FSLH   &kp RSHFT
-                            &mo 2      &mo 3      &mo 3      &mo 1      &kp SPACE     &kp RET  &mo 2      &mo 4      &mo 1      &kp RGUI
+                            &mo 2      &mo 3      &mo 5      &mo 1      &kp SPACE     &kp RET  &mo 2      &mo 5      &mo 1      &kp RGUI
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -107,8 +107,8 @@
         Tmp {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &kp W   &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &kp A   &kp S   &kp D   &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
                 &trans  &trans  &trans  &trans  &trans    &trans  &mo 2   &trans  &trans  &trans
             >;
@@ -121,6 +121,16 @@
 &trans  &kp O      &kp I       &kp E      &kp N   &kp M                     &kp G   &kp T   &kp S   &kp R   &kp A   &trans
 &trans  &kp SLASH  &kp PERIOD  &kp COMMA  &kp H   &kp K   &trans    &trans  &kp V   &kp D   &kp C   &kp X   &kp Z   &trans
                    &trans      &trans     &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        layer_6 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
