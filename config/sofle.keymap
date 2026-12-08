@@ -67,11 +67,11 @@
 
         Reverse {
             bindings = <
-&trans  &trans     &trans      &trans     &trans         &trans                          &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp SEMI   &kp Y       &kp U      &kp L          &kp J                           &kp B   &kp P   &kp F   &kp W   &kp Q   &trans
-&trans  &kp O      &kp I       &kp E      &kp N          &kp M                           &kp G   &kp T   &kp S   &kp R   &kp A   &trans
-&trans  &kp SLASH  &kp PERIOD  &kp COMMA  &kp H          &kp K      &trans       &trans  &kp V   &kp D   &kp C   &kp X   &kp Z   &trans
-                   &trans      &trans     &kp BACKSPACE  &kp ENTER  &kp SPACE    &trans  &trans  &trans  &trans  &trans
+&trans  &trans     &trans      &trans     &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp SEMI   &kp Y       &kp U      &kp L   &kp J                     &kp B   &kp P   &kp F   &kp W   &kp Q   &trans
+&trans  &kp O      &kp I       &kp E      &kp N   &kp M                     &kp G   &kp T   &kp S   &kp R   &kp A   &trans
+&trans  &kp SLASH  &kp PERIOD  &kp COMMA  &kp H   &kp K   &trans    &trans  &kp V   &kp D   &kp C   &kp X   &kp Z   &trans
+                   &trans      &trans     &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
             >;
         };
 
@@ -82,7 +82,7 @@
 &kp GRAVE  &kp RALT  &trans     &trans     &trans     &trans                                   &emdash    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F12
 &trans     &sk LGUI  &sk LALT   &sk LCTRL  &sk LSHFT  &kp LC(T)                                &kp MINUS  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SQT       &kp BSLH
 &trans     &kp ESC   &kp LC(X)  &kp LC(C)  &kp LC(D)  &kp LC(A)  &trans                &trans  &kp EQUAL  &kp NUMBER_1  &kp NUMBER_2  &kp N3        &kp FSLH      &trans
-                     &trans     &trans     &trans     &trans     &kp LC(LEFT_SHIFT)    &trans  &trans     &trans        &trans        &trans
+                     &trans     &trans     &mo 4      &trans     &kp LC(LEFT_SHIFT)    &trans  &trans     &trans        &trans        &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -95,7 +95,7 @@
 &trans      &kp GRAVE     &kp F7        &kp F8        &kp F9        &kp F10                         &trans  &trans     &kp UP     &trans    &kp RALT  &trans
 &trans      &kp LBKT      &kp F4        &kp F5        &kp F6        &kp F11                         &trans  &sk RSHFT  &sk LCTRL  &sk LALT  &sk RGUI  &trans
 &trans      &kp RBKT      &kp F1        &kp F2        &kp F3        &kp F12       &trans    &trans  &trans  &trans     &trans     &trans    &trans    &trans
-                          &trans        &kp LSHFT     &trans        &trans        &trans    &trans  &trans  &trans     &trans     &trans
+                          &trans        &kp LSHFT     &trans        &trans        &trans    &trans  &trans  &mo 5      &trans     &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -108,7 +108,7 @@
 &trans      &kp HOME      &kp BSPC             &kp UP                     &kp DEL                  &kp PG_UP                      &mkp MB4  &msc SCRL_LEFT  &mmv MOVE_UP    &msc SCRL_RIGHT  &msc SCRL_UP    &none
 &none       &kp END       &kp LEFT             &kp DOWN                   &kp RIGHT                &kp PG_DN                      &mkp MB5  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &none
 &none       &kp RET       &ht_kp LEFT_ALT TAB  &mod_mkp LEFT_CONTROL MB1  &mod_mkp LEFT_SHIFT MB2  &mkp MCLK     &trans    &none  &trans    &none           &none           &none            &none           &none
-                          &none                &none                      &none                    &trans        &none     &none  &none     &none           &none           &none
+                          &none                &none                      &trans                   &mo 2         &none     &none  &none     &none           &none           &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -120,7 +120,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans    &trans  &mo 3   &trans  &trans  &trans
             >;
         };
     };
