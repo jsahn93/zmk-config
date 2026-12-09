@@ -8,7 +8,7 @@
         compatible = "zmk,combos";
 
         caps {
-            bindings = <&ht_kp LS(LG(S)) CAPSLOCK>;
+            bindings = <&ht_kp LS(LG(R)) CAPSLOCK>;
             key-positions = <15 27>;
         };
     };
