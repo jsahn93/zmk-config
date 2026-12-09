@@ -11,6 +11,11 @@
             bindings = <&ht_kp LS(LG(R)) CAPSLOCK>;
             key-positions = <15 27>;
         };
+
+        ctrl+shift {
+            bindings = <&kp LC(LEFT_SHIFT)>;
+            key-positions = <54 53>;
+        };
     };
 
     behaviors {
@@ -20,7 +25,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <150>;
+            tapping-term-ms = <120>;
             flavor = "tap-preferred";
         };
 
@@ -68,11 +73,11 @@
         Numpad {
             display-name = "numpad";
             bindings = <
-&trans     &trans      &trans         &trans     &trans      &trans                                   &kp F6     &kp F7        &kp F8        &kp F9        &kp F10       &kp F11
-&kp GRAVE  &kp ESCAPE  &kp BACKSPACE  &trans     &kp DELETE  &trans                                   &emdash    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F12
-&trans     &sk LGUI    &sk LALT       &sk LCTRL  &sk LSHFT   &kp LC(T)                                &kp MINUS  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SQT       &kp BSLH
-&trans     &kp ENTER   &kp LC(X)      &kp LC(C)  &kp LC(D)   &kp LC(A)  &trans                &trans  &kp EQUAL  &kp NUMBER_1  &kp NUMBER_2  &kp N3        &kp FSLH      &trans
-                       &trans         &trans     &mo 3       &trans     &kp LC(LEFT_SHIFT)    &trans  &trans     &trans        &trans        &trans
+&trans     &trans      &trans         &trans     &trans      &trans                       &kp F6     &kp F7        &kp F8        &kp F9        &kp F10       &kp F11
+&kp GRAVE  &kp ESCAPE  &kp BACKSPACE  &trans     &kp DELETE  &trans                       &emdash    &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F12
+&trans     &sk LGUI    &sk LALT       &sk LCTRL  &sk LSHFT   &kp LC(T)                    &kp MINUS  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SQT       &kp BSLH
+&trans     &kp ENTER   &kp LC(X)      &kp LC(C)  &kp LC(D)   &kp LC(A)  &trans    &trans  &kp EQUAL  &kp NUMBER_1  &kp NUMBER_2  &kp N3        &kp FSLH      &trans
+                       &trans         &trans     &mo 3       &trans     &trans    &trans  &trans     &trans        &trans        &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
