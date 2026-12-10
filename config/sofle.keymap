@@ -53,8 +53,8 @@
                 <&kp LEFT_ALT>;
 
             label = "EMDASH";
-            wait-ms = <35>;
-            tap-ms = <35>;
+            wait-ms = <5>;
+            tap-ms = <5>;
         };
     };
 
